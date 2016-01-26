@@ -15,6 +15,6 @@ Move root certificate file to here. Not it's OK.
 or
 @cd /etc/ssl/certs@
 @cat rootca.crt >> ca-bundle.crt@
-
-
+** python way
+@export CURL_CA_BUNDLE=$HOME/rootca.crt@
 
