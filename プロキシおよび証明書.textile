@@ -12,6 +12,9 @@ Move root certificate file to here. Not it's OK.
 @cat ~/rootca.crt >> ca-certificates.crt@
 ** curl way
 @export CURL_CA_BUNDLE=$HOME/rootca.crt@
+or
+@cd /etc/ssl/certs@
+@cat rootca.crt >> ca-bundle.crt@
 
 
 
