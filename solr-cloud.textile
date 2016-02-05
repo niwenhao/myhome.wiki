@@ -22,4 +22,11 @@ $ZK_HOME/bin/zkServer.sh start
 ## サーバ初期化準備
 @/var/lib/solr_dir/solr/solr.xml@
 ## startup
-$SOLR_HOME/bin/slor start -s /var/lib/solr_dir/solr -z localhost:2181
+@$SOLR_HOME/bin/slor start -s /var/lib/solr_dir/solr -z localhost:2181@
+
+クラスター毎
+<hr/>
+# コア定義をzookeeperに入れる。
+@$SOLR_HOME/server/scripts/cloud-scripts/zkcli.sh --zkhost localhost:2181 -cmd upconfig -confdir $SOLR_HOME/server/solr/configsets/data_driven_schema_configs/conf -confname gettingstarted@
+# コレクションを作成
+@curl 'http://localhost:8983/solr/admin/collections?action=CREATE&name=gettingstarted&numShards=2&replicationFactor=2&maxShardsPerNode=2&collection.configName=gettingstarted'
