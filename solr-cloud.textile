@@ -20,7 +20,7 @@ server.4=172.17.0.5:2888:3888
 $ZK_HOME/bin/zkServer.sh start
 # solr構築
 ## サーバ初期化準備
-@/var/lib/solr_dir/solr/solr.xml@
+"/var/lib/solr_dir/solr/solr.xml":https://github.com/niwenhao/myhome/blob/master/solr.xml
 ## startup
 @$SOLR_HOME/bin/slor start -s /var/lib/solr_dir/solr -z localhost:2181@
 
