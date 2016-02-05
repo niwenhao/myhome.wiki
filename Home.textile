@@ -3,3 +3,4 @@
 # rbenv
 # Vundle
 # [[プロキシおよび証明書]]
+# [[solr cloud]]
