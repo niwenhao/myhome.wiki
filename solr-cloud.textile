@@ -1,4 +1,6 @@
 構築法
+全サーバ
+<hr/>
 # zookeeper構築
 ## config
 @$ZK_HOME/conf/zoo.conf@
@@ -7,6 +9,7 @@ tickTime=2000
 initLimit=10
 syncLimit=5
 dataDir=/var/lib/zookeeper
+clientPort=2181
 server.1=172.17.0.2:2888:3888
 server.2=172.17.0.3:2888:3888
 server.3=172.17.0.4:2888:3888
@@ -18,29 +21,5 @@ $ZK_HOME/bin/zkServer.sh start
 # solr構築
 ## サーバ初期化準備
 @/var/lib/solr_dir/solr/solr.xml@
-<pre><code>
-<?xml version="1.0" encoding="UTF-8" ?>
-<solr>
-
-  <solrcloud>
-
-    <str name="host">${host:}</str>
-    <int name="hostPort">${jetty.port:8983}</int>
-    <str name="hostContext">${hostContext:solr}</str>
-
-    <bool name="genericCoreNodeNames">${genericCoreNodeNames:true}</bool>
-
-    <int name="zkClientTimeout">${zkClientTimeout:30000}</int>
-    <int name="distribUpdateSoTimeout">${distribUpdateSoTimeout:600000}</int>
-    <int name="distribUpdateConnTimeout">${distribUpdateConnTimeout:60000}</int>
-
-  </solrcloud>
-
-  <shardHandlerFactory name="shardHandlerFactory"
-    class="HttpShardHandlerFactory">
-    <int name="socketTimeout">${socketTimeout:600000}</int>
-    <int name="connTimeout">${connTimeout:60000}</int>
-  </shardHandlerFactory>
-
-</solr>
-</code></pre>
+## startup
+$SOLR_HOME/bin/slor start -s /var/lib/solr_dir/solr -z localhost:2181
