@@ -19,28 +19,28 @@ $ZK_HOME/bin/zkServer.sh start
 ## サーバ初期化準備
 @/var/lib/solr_dir/solr/solr.xml@
 <pre>
-<?xml version="1.0" encoding="UTF-8" ?>
-<solr>
+&lt;?xml version="1.0" encoding="UTF-8" ?&gt;
+&lt;solr&gt;
 
-  <solrcloud>
+  &lt;solrcloud&gt;
 
-    <str name="host">${host:}</str>
-    <int name="hostPort">${jetty.port:8983}</int>
-    <str name="hostContext">${hostContext:solr}</str>
+    &lt;str name="host"&gt;${host:}&lt;/str&gt;
+    &lt;int name="hostPort"&gt;${jetty.port:8983}&lt;/int&gt;
+    &lt;str name="hostContext"&gt;${hostContext:solr}&lt;/str&gt;
 
-    <bool name="genericCoreNodeNames">${genericCoreNodeNames:true}</bool>
+    &lt;bool name="genericCoreNodeNames"&gt;${genericCoreNodeNames:true}&lt;/bool&gt;
 
-    <int name="zkClientTimeout">${zkClientTimeout:30000}</int>
-    <int name="distribUpdateSoTimeout">${distribUpdateSoTimeout:600000}</int>
-    <int name="distribUpdateConnTimeout">${distribUpdateConnTimeout:60000}</int>
+    &lt;int name="zkClientTimeout"&gt;${zkClientTimeout:30000}&lt;/int&gt;
+    &lt;int name="distribUpdateSoTimeout"&gt;${distribUpdateSoTimeout:600000}&lt;/int&gt;
+    &lt;int name="distribUpdateConnTimeout"&gt;${distribUpdateConnTimeout:60000}&lt;/int&gt;
 
-  </solrcloud>
+  &lt;/solrcloud&gt;
 
-  <shardHandlerFactory name="shardHandlerFactory"
-    class="HttpShardHandlerFactory">
-    <int name="socketTimeout">${socketTimeout:600000}</int>
-    <int name="connTimeout">${connTimeout:60000}</int>
-  </shardHandlerFactory>
+  &lt;shardHandlerFactory name="shardHandlerFactory"
+    class="HttpShardHandlerFactory"&gt;
+    &lt;int name="socketTimeout"&gt;${socketTimeout:600000}&lt;/int&gt;
+    &lt;int name="connTimeout"&gt;${connTimeout:60000}&lt;/int&gt;
+  &lt;/shardHandlerFactory&gt;
 
-</solr>
+&lt;/solr&gt;
 </pre>
