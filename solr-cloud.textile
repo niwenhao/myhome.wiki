@@ -11,7 +11,8 @@ $ZK_HOME/bin/zkServer.sh start
 ## サーバ初期化準備
 "/var/lib/solr_dir/solr/solr.xml":https://github.com/niwenhao/myhome/blob/master/solr.xml
 ## startup
-@$SOLR_HOME/bin/slor start -s /var/lib/solr_dir/solr -z localhost:2181@
+@$SOLR_HOME/bin/slor start -cloud -s /var/lib/solr_dir/solr -z localhost:2181@
+### クラスター用サブネットがあって、このサブネットを利用するしたい場合、@-h ipaddr@を利用する。
 
 クラスター毎
 <hr/>
