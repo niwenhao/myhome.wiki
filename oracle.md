@@ -1,3 +1,5 @@
+# redhat6.5
+
 #   install package
 
     cat <<END | xargs yum install -y 
