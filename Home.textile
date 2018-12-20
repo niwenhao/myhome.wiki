@@ -8,3 +8,4 @@
 # [[oracle]]
 # [[About Video]]
 # [[Electron-React]]
+# [[React-Redux]]
