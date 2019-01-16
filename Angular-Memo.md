@@ -1,3 +1,13 @@
+# [ShortCut](https://angular.io/guide/cheatsheet)
+# @NgModule
+Angularの中心的な構成を示すもの、おそらく、コア以外、沢山のモジュールで構成される。  
+機能が足りないときの拡張としても、この機能を利用できる。
+* declarations: モジュール内利用する部品
+* imports: 利用するモジュール（@NgModuleをつくクラス）
+* exports: 他モジュールに提供する部品
+* providers: モジュールのDIサービス
+* bootstrap: root Componen
+
 # Modules
 
 # Components
@@ -80,3 +90,34 @@
                 ServiceSecondType
             ]
         })
+
+# Form Control
+* Reactive
+  * Sample
+
+        import { Component } from '@angular/core';
+        import { FormControl } from '@angular/forms';
+
+        @Component({
+        selector: 'app-reactive-favorite-color',
+        template: `
+            Favorite Color: <input type="text" [formControl]="favoriteColorControl">
+        `
+        })
+        export class FavoriteColorComponent {
+        favoriteColorControl = new FormControl('');
+        }
+* Template-driven
+  * sample
+
+        import { Component } from '@angular/core';
+        
+        @Component({
+            selector: 'app-template-favorite-color',
+            template: `
+            Favorite Color: <input type="text" [(ngModel)]="favoriteColor">
+            `
+        })
+        export class FavoriteColorComponent {
+            favoriteColor = '';
+        }
