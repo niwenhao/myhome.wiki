@@ -2,6 +2,7 @@
 
 # rbenv
 # Vundle
+# [[Java]]
 # [[プロキシおよび証明書]]
 # [[solr cloud]]
 # [[Redmine移行]]
