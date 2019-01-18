@@ -1,4 +1,5 @@
 * source
+
         package jp.samplesample.application.configuration;
 
         import org.apache.http.conn.ssl.X509HostnameVerifier;
