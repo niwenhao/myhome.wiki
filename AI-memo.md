@@ -30,6 +30,14 @@
 
 ![](sigmod-chart.png)
 
+### RELU
+
+f(x) = max(0, x)
+
+![](ReLU.png)
+
+![](soft-plus.png)
+
 ## 深層のこと
 
 ### オートエンコーダ
